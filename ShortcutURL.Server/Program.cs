@@ -10,9 +10,11 @@ builder.AddRedisClientBuilder("cache")
 // Add services to the container.
 builder.Services.AddProblemDetails();
 
-builder.AddNpgsqlDbContext<UrlDbContext>("postgresdb",
+// DB connected using table name 
+builder.AddNpgsqlDbContext<UrlDbContext>("pgdb",
     settings => { settings.DisableHealthChecks = false; });
 builder.EnrichNpgsqlDbContext<UrlDbContext>();
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 

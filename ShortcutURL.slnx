@@ -1,8 +1,13 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
   <Project Path="frontend/frontend.esproj">
     <Build />
     <Deploy />
   </Project>
   <Project Path="ShortcutURL.AppHost/ShortcutURL.AppHost.csproj" />
   <Project Path="ShortcutURL.Server/ShortcutURL.Server.csproj" />
+  <Project Path="ShortcutURL.Tests/ShortcutURL.Tests.csproj" Id="b8b90198-2fcf-4d07-8afe-4894bd400286" />
 </Solution>
